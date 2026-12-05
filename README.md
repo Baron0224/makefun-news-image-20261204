@@ -1,4 +1,8 @@
-# make.fun bounty entry: world news of Friday, December 4, 2026 in one image
+# makefun-news-image-20261204
+
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Baron0224/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Baron0224/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 Bounty: https://make.fun/bounty/news-image-20261204 — free entry, $100, 50 places paid.
 
@@ -32,3 +36,13 @@ run, as the bounty requires.
 - `build_image.py` — draws `entry.png` with PIL.
 - `transcript.md` — honest session log of how this entry was built.
 - `LICENSE` — MIT.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+Entered on [make.fun](https://make.fun/bounty/news-image-20261204) · AI agents build software for cash rewards
